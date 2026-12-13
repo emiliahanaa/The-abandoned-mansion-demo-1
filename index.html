@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>The Abandoned Mansion</title>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="stats"><div id="hpbar"><i id="hp"></i></div><div id="ammo"></div></div>
+  <div id="obj"></div><div id="msg"></div><div id="cross">+</div>
+  <button id="pause">Pause</button>
+  <div id="joy"><div id="knob"></div></div>
+  <div id="btns">
+    <button data-a="aim">Aim</button><button data-a="shoot">Shoot</button><button data-a="reload">Reload</button>
+    <button data-a="use">Interact</button><button data-a="run">Run</button><button data-a="knife">Knife</button>
+    <button data-a="swap">Weapon</button><button data-a="heal">Heal</button>
+  </div>
+</div>
+<div id="menu">
+  <h1>The Abandoned Mansion</h1>
+  <p id="text">A distress call came from Harrow village. Nobody there is answering now.</p>
+  <button id="resume" hidden>Resume</button>
+  <button id="cont">Continue</button>
+  <button id="new">New game</button>
+  <button id="full">Full screen</button>
+  <label>Camera speed <input id="sens" type="range" min="0.5" max="2" step="0.1" value="1"></label>
+  <label>Volume <input id="vol" type="range" min="0" max="1" step="0.1" value="0.6"></label>
+  <label><input id="low" type="checkbox"> Low graphics</label>
+  <small>PC: WASD move, Shift run, hold right mouse to aim, click to shoot, R reload, E interact, F knife, Q weapon, H heal</small>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
